@@ -453,6 +453,78 @@
       "objectId": "2111697980600625",
       "source": "https://2gis.ru/chelyabinsk/geo/2111697980600625",
       "checkedAt": "2026-11-13"
+    },
+    {
+      "address": "Ефрейтора Потехина 4",
+      "formattedAddress": "улица им. ефрейтора Потехина, 4",
+      "lon": 61.241121,
+      "lat": 55.097896,
+      "objectId": "70030076616275254",
+      "source": "https://2gis.ru/chelyabinsk/geo/70030076616275254",
+      "checkedAt": "2026-11-17"
+    },
+    {
+      "address": "Цинковая 1",
+      "formattedAddress": "Цинковая улица, 1",
+      "lon": 61.382046,
+      "lat": 55.191198,
+      "objectId": "2111697980491924",
+      "source": "https://2gis.ru/chelyabinsk/geo/2111697980491924",
+      "checkedAt": "2026-11-18"
+    },
+    {
+      "address": "Котина 5",
+      "formattedAddress": "улица Котина, 5",
+      "lon": 61.453994,
+      "lat": 55.177577,
+      "objectId": "2111697980500722",
+      "source": "https://2gis.ru/chelyabinsk/geo/2111697980500722",
+      "checkedAt": "2026-11-19"
+    },
+    {
+      "address": "Котина 13",
+      "formattedAddress": "улица Котина, 13",
+      "lon": 61.450409,
+      "lat": 55.177442,
+      "objectId": "2111697980500656",
+      "source": "https://2gis.ru/chelyabinsk/geo/2111697980500656",
+      "checkedAt": "2026-11-19"
+    },
+    {
+      "address": "Комсомольский проспект 91",
+      "formattedAddress": "Комсомольский проспект, 91",
+      "lon": 61.308001,
+      "lat": 55.193305,
+      "objectId": "2111697980494027",
+      "source": "https://2gis.ru/chelyabinsk/geo/2111697980494027",
+      "checkedAt": "2026-11-24"
+    },
+    {
+      "address": "Шишкина 69",
+      "formattedAddress": "улица Шишкина, 69",
+      "lon": 61.480156,
+      "lat": 55.186785,
+      "objectId": "2111697980571883",
+      "source": "https://2gis.ru/chelyabinsk/geo/2111697980571883",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "address": "мамина 25а",
+      "formattedAddress": "улица Мамина, 25а",
+      "lon": 61.486014,
+      "lat": 55.189616,
+      "objectId": "2111697980502656",
+      "source": "https://2gis.ru/chelyabinsk/geo/2111697980502656",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "address": "Танкистов 138б",
+      "formattedAddress": "улица Танкистов, 138Б",
+      "lon": 61.469538,
+      "lat": 55.17281,
+      "objectId": "2111697980500413",
+      "source": "https://2gis.ru/chelyabinsk/geo/2111697980500413",
+      "checkedAt": "2026-11-26"
     }
   ]
 }
