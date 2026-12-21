@@ -525,6 +525,60 @@
       "objectId": "2111697980500413",
       "source": "https://2gis.ru/chelyabinsk/geo/2111697980500413",
       "checkedAt": "2026-11-26"
+    },
+    {
+      "address": "Молодогвардейцев 76",
+      "formattedAddress": "улица Молодогвардейцев, 76",
+      "lon": 61.331864,
+      "lat": 55.175648,
+      "objectId": "2111697980537656",
+      "source": "https://2gis.ru/chelyabinsk/geo/2111697980537656",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "address": "Молодогвардейцев 60а",
+      "formattedAddress": "улица Молодогвардейцев, 60а",
+      "lon": 61.329808,
+      "lat": 55.184747,
+      "objectId": "2111697980495573",
+      "source": "https://2gis.ru/chelyabinsk/geo/2111697980495573",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "address": "Комсомольский 75",
+      "formattedAddress": "Комсомольский проспект, 75",
+      "lon": 61.313618,
+      "lat": 55.192414,
+      "objectId": "2111697980494056",
+      "source": "https://2gis.ru/chelyabinsk/geo/2111697980494056",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "address": "Маршала Чуйкова 13а",
+      "formattedAddress": "улица Маршала Чуйкова, 13а",
+      "lon": 61.295322,
+      "lat": 55.211969,
+      "objectId": "70030076201920324",
+      "source": "https://2gis.ru/chelyabinsk/geo/70030076201920324",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "address": "Александра Шмакова 26",
+      "formattedAddress": "улица Александра Шмакова, 26",
+      "lon": 61.277805,
+      "lat": 55.21185,
+      "objectId": "70030076127952023",
+      "source": "https://2gis.ru/chelyabinsk/geo/70030076127952023",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "address": "Маяковского 9",
+      "formattedAddress": "улица Маяковского, 9",
+      "lon": 61.376077,
+      "lat": 55.186754,
+      "objectId": "2111697980492307",
+      "source": "https://2gis.ru/chelyabinsk/geo/2111697980492307",
+      "checkedAt": "2026-12-14"
     }
   ]
 }
