@@ -56,8 +56,6 @@ views:
         direction: DESC
       - property: formula.author_links
         direction: ASC
-      - property: formula.book_link
-        direction: ASC
       - property: rating
         direction: DESC
   - type: table
