@@ -579,6 +579,62 @@
       "objectId": "2111697980492307",
       "source": "https://2gis.ru/chelyabinsk/geo/2111697980492307",
       "checkedAt": "2026-12-14"
+    },
+    {
+      "address": "Олимпийская 10",
+      "formattedAddress": "Олимпийская улица, 10",
+      "lon": 61.259115,
+      "lat": 55.127447,
+      "objectId": "70030076423636671",
+      "source": "https://2gis.ru/chelyabinsk/geo/70030076423636671",
+      "checkedAt": "2026-12-22",
+      "alternatives": [
+        {
+          "address": "Олимпийская 10",
+          "formattedAddress": "Олимпийская улица, 10",
+          "lon": 61.53,
+          "lat": 55.2433,
+          "objectId": "70030076152692228",
+          "source": "https://2gis.ru/chelyabinsk/geo/70030076152692228",
+          "checkedAt": "2026-12-22"
+        },
+        {
+          "address": "Олимпийская 10",
+          "formattedAddress": "Олимпийская улица, 10",
+          "lon": 61.201464,
+          "lat": 55.111649,
+          "objectId": "70030077083746965",
+          "source": "https://2gis.ru/chelyabinsk/geo/70030077083746965",
+          "checkedAt": "2026-12-22"
+        },
+        {
+          "address": "Олимпийская 10",
+          "formattedAddress": "Олимпийская улица, 10",
+          "lon": 61.635842,
+          "lat": 55.243736,
+          "objectId": "70030076973278218",
+          "source": "https://2gis.ru/chelyabinsk/geo/70030076973278218",
+          "checkedAt": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "address": "Проспект победы 334б",
+      "formattedAddress": "проспект Победы, 334Б",
+      "lon": 61.326862,
+      "lat": 55.191424,
+      "objectId": "2111697980497602",
+      "source": "https://2gis.ru/chelyabinsk/geo/2111697980497602",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "address": "Чичерина 34а",
+      "formattedAddress": "улица Чичерина, 34а",
+      "lon": 61.295585,
+      "lat": 55.179387,
+      "objectId": "2111698000585654",
+      "source": "https://2gis.ru/chelyabinsk/geo/2111698000585654",
+      "checkedAt": "2026-12-27"
     }
   ]
 }
